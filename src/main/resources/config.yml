@@ -1,0 +1,40 @@
+# Names used by /nick name random (max 16 chars, A-Z, 0-9, _).
+random-names:
+  - NebulaFox
+  - PixelPilot
+  - CopperCreeper
+  - LunarByte
+  - MossyMiner
+  - QuartzKnight
+  - EmberEcho
+  - CloudCrafter
+
+# Rank labels shown while nicked.
+ranks:
+  DEFAULT: "&7"
+  VIP: "&a[VIP] "
+  VIP+: "&a[VIP&6+&a] "
+  MVP: "&b[MVP] "
+  MVP+: "&b[MVP&c+&b] "
+
+# Used only when LPC is NOT installed. With LPC, use %nickbook_...% in LPC config.
+fallback-chat-format: true
+
+# True = actually swaps NMS GameProfile name & skin so other players see your fake username above your head.
+disguise-profile: true
+
+# True = sends a self respawn refresh packet when your skin changes so you see your own new skin.
+self-respawn-refresh: true
+
+# True = hides overhead nametag completely in TAB while nicked (false = shows fake rank + fake username).
+hide-nametag: false
+
+# TAB unlimited-nametag extra lines (subtitles) to clear while nicked.
+tab-hidden-lines:
+  - belowname
+  - abovename
+  - subtitle
+
+# Optional signed skin textures for "Random skin" (value + signature from MineSkin).
+# If empty, "Random skin" and "Steve/Alex skin" strip your real skin so it stays hidden.
+random-skins: []
